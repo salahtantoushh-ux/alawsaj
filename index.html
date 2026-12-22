@@ -1,0 +1,3500 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0E3A4F">
+    <title>شركة العوسج الجديد | لصناعة الأعلاف</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <meta name="description" content="شركة العوسج الجديد لصناعة الأعلاف - سيدي فرج، بنغازي. تأسست 2017.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary-dark-green: #0E3A4F;
+            --color-secondary-green: #1D5C73;
+            --color-wheat-gold: #D9A021;
+            --color-light-gold: #EDBC4A;
+            --color-sky-blue: #7AC4E0;
+            --color-background-cream: #F7F4EC;
+
+            --green-900: #0E3A4F;
+            --green-800: #0E3A4F;
+            --green-700: #1D5C73;
+            --green-600: #1D5C73;
+            --green-500: #2C7A8C;
+            --green-100: #E4ECEC;
+            --green-50: #F5F8F7;
+            
+            --gold: #D9A021;
+            --gold-light: #EDBC4A;
+            --blue: #7AC4E0;
+            
+            --white: #FFFFFF;
+            --off-white: #F7F4EC;
+            --cream: #F7F4EC;
+            --gray-50: #F5F7F4;
+            --gray-100: #EBEFEA;
+            --gray-300: #C8D0C7;
+            --gray-500: #7A857A;
+            --gray-700: #4A5449;
+            --gray-900: #1E2A1E;
+            
+            --glass-bg: rgba(255, 255, 255, 0.55);
+            --glass-bg-strong: rgba(255, 255, 255, 0.75);
+            --glass-border: rgba(255, 255, 255, 0.7);
+            --glass-shadow: 0 8px 32px rgba(14, 58, 79, 0.12);
+            --glass-blur: blur(20px) saturate(180%);
+            
+            --font-heading: 'IBM Plex Sans Arabic', 'Tajawal', sans-serif;
+            --font-body: 'Tajawal', 'IBM Plex Sans Arabic', sans-serif;
+            
+            --section-y: 100px;
+            --container: 1240px;
+            
+            --r-sm: 12px;
+            --r-md: 20px;
+            --r-lg: 28px;
+            --r-xl: 36px;
+            --r-full: 999px;
+            
+            --shadow-sm: 0 2px 12px rgba(14, 58, 79, 0.06);
+            --shadow-md: 0 8px 32px rgba(14, 58, 79, 0.1);
+            --shadow-lg: 0 20px 60px rgba(14, 58, 79, 0.15);
+            
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+            --t-fast: 0.3s var(--ease);
+            --t-normal: 0.5s var(--ease);
+            --t-slow: 0.8s var(--ease);
+
+            --logo-size: 75px;
+            --header-height: 90px;
+            --header-height-scrolled: 80px;
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.75;
+            color: var(--gray-900);
+            background: var(--color-background-cream);
+            overflow-x: hidden;
+            width: 100%;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        img, svg, video {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--t-fast);
+        }
+
+        ul, ol { list-style: none; }
+
+        button {
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-family: inherit;
+            font-size: inherit;
+            color: inherit;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section {
+            padding: var(--section-y) 0;
+            position: relative;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 64px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 20px;
+            background: var(--glass-bg-strong);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            color: var(--color-primary-dark-green);
+            border-radius: var(--r-full);
+            font-family: var(--font-heading);
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 0.02em;
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .eyebrow::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--color-wheat-gold);
+            border-radius: 50%;
+        }
+
+        .section-title {
+            font-size: clamp(1.75rem, 4vw, 2.75rem);
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+            margin-bottom: 16px;
+            line-height: 1.2;
+        }
+
+        .section-desc {
+            font-size: clamp(0.95rem, 2vw, 1.1rem);
+            color: var(--gray-700);
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 32px;
+            border-radius: var(--r-full);
+            font-family: var(--font-heading);
+            font-size: 0.98rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--t-fast);
+            white-space: nowrap;
+            position: relative;
+            overflow: hidden;
+            border: 1.5px solid transparent;
+        }
+
+        .btn svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            transition: var(--t-fast);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            color: var(--white);
+            box-shadow: 0 8px 24px rgba(14, 58, 79, 0.25);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(14, 58, 79, 0.35);
+        }
+
+        .btn-primary:hover svg {
+            transform: translateX(-4px);
+        }
+
+        .btn-glass {
+            background: var(--glass-bg-strong);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            color: var(--color-primary-dark-green);
+            border-color: var(--glass-border);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .btn-glass:hover {
+            background: rgba(255, 255, 255, 0.95);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 40px rgba(14, 58, 79, 0.18);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            color: var(--color-primary-dark-green);
+            box-shadow: 0 8px 24px rgba(217, 160, 33, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 32px rgba(217, 160, 33, 0.45);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--color-primary-dark-green);
+            border-color: var(--color-primary-dark-green);
+        }
+
+        .btn-outline:hover {
+            background: var(--color-primary-dark-green);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* HEADER */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+            background: rgba(247, 244, 236, 0.7);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            transition: var(--t-fast);
+            border: none;
+            box-shadow: none;
+        }
+
+        .header::before,
+        .header::after {
+            content: none;
+            display: none;
+        }
+
+        .header.scrolled {
+            background: rgba(247, 244, 236, 0.95);
+            box-shadow: 0 8px 32px rgba(14, 58, 79, 0.08);
+            height: var(--header-height-scrolled);
+            border: none;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            height: var(--logo-size);
+            width: auto;
+            object-fit: contain;
+            transition: var(--t-fast);
+            filter: drop-shadow(0 4px 16px rgba(14, 58, 79, 0.15));
+        }
+
+        .header.scrolled .logo img {
+            height: var(--logo-size);
+        }
+
+        .logo:hover img {
+            transform: scale(1.05);
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .logo-name {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+            white-space: nowrap;
+        }
+
+        .logo-name span {
+            color: var(--color-secondary-green);
+        }
+
+        .logo-tag {
+            font-size: 0.78rem;
+            color: var(--gray-500);
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .nav {
+            display: none;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            padding: 10px 16px;
+            font-family: var(--font-heading);
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            border-radius: var(--r-full);
+            transition: var(--t-fast);
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--color-primary-dark-green);
+            background: rgba(217, 160, 33, 0.1);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .lang-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 48px;
+            height: 48px;
+            padding: 0 16px;
+            border-radius: var(--r-full);
+            background: var(--glass-bg-strong);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            color: var(--color-primary-dark-green);
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            border: 1.5px solid var(--glass-border);
+            transition: var(--t-fast);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .lang-btn:hover {
+            background: rgba(255,255,255,0.95);
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(14, 58, 79, 0.15);
+        }
+
+        .header-cta {
+            display: none;
+            padding: 13px 24px;
+            font-size: 0.88rem;
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 48px;
+            height: 48px;
+            border-radius: var(--r-full);
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            gap: 5px;
+            transition: var(--t-fast);
+            flex-shrink: 0;
+            box-shadow: 0 6px 20px rgba(14, 58, 79, 0.25);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: var(--white);
+            border-radius: 2px;
+            transition: var(--t-fast);
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: var(--header-height);
+            left: 0;
+            right: 0;
+            background: rgba(247, 244, 236, 0.98);
+            backdrop-filter: blur(24px) saturate(180%);
+            -webkit-backdrop-filter: blur(24px) saturate(180%);
+            border: none;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s var(--ease);
+            z-index: 999;
+            box-shadow: 0 20px 40px rgba(14, 58, 79, 0.1);
+        }
+
+        .mobile-menu.active {
+            max-height: 700px;
+            overflow-y: auto;
+        }
+
+        .mobile-menu-inner {
+            padding: 16px 24px 24px;
+        }
+
+        .mobile-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 20px;
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--gray-700);
+            border-radius: var(--r-md);
+            transition: var(--t-fast);
+            margin-bottom: 4px;
+        }
+
+        .mobile-link:hover,
+        .mobile-link.active {
+            color: var(--color-primary-dark-green);
+            background: rgba(217, 160, 33, 0.1);
+        }
+
+        .mobile-link svg {
+            width: 22px;
+            height: 22px;
+            color: var(--color-secondary-green);
+            flex-shrink: 0;
+        }
+
+        .mobile-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid var(--gray-100);
+        }
+
+        .mobile-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            background: var(--green-50);
+            border-radius: var(--r-md);
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-primary-dark-green);
+            transition: var(--t-fast);
+        }
+
+        .mobile-contact-item:hover {
+            background: var(--green-100);
+        }
+
+        .mobile-contact-item svg {
+            width: 18px;
+            height: 18px;
+            color: var(--color-secondary-green);
+            flex-shrink: 0;
+        }
+
+        .mobile-cta {
+            margin-top: 16px;
+            width: 100%;
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            padding: 160px 0 120px;
+            overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg,
+                rgba(14, 58, 79, 0.55) 0%,
+                rgba(14, 58, 79, 0.35) 50%,
+                rgba(14, 58, 79, 0.65) 100%);
+            z-index: 1;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            text-align: center;
+        }
+
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 22px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            color: var(--color-light-gold);
+            border-radius: var(--r-full);
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 28px;
+            border: 1px solid rgba(243, 189, 56, 0.5);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+        }
+
+        .hero-eyebrow .dot {
+            width: 8px;
+            height: 8px;
+            background: var(--color-light-gold);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(243, 189, 56, 0.5); }
+            50% { box-shadow: 0 0 0 8px rgba(243, 189, 56, 0); }
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 6vw, 4.25rem);
+            font-weight: 700;
+            color: var(--white);
+            line-height: 1.15;
+            margin-bottom: 24px;
+            letter-spacing: -0.03em;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.5);
+        }
+
+        .hero-title .accent {
+            color: var(--color-light-gold);
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-desc {
+            font-size: clamp(1rem, 2vw, 1.15rem);
+            color: rgba(255, 255, 255, 0.95);
+            line-height: 1.8;
+            max-width: 560px;
+            margin: 0 auto 40px;
+            text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        .hero-visual {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-visual-wrap {
+            position: relative;
+            width: 100%;
+            max-width: 460px;
+            aspect-ratio: 1;
+        }
+
+        .hero-visual-bg {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(243, 189, 56, 0.3), rgba(217, 160, 33, 0.3));
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.35);
+            animation: float 6s ease-in-out infinite;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .hero-visual-img {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 82%;
+            height: 82%;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+            z-index: 2;
+            border: 4px solid rgba(255,255,255,0.35);
+        }
+
+        .hero-badge-float {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 14px 20px;
+            border-radius: var(--r-md);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 3;
+            animation: float 5s ease-in-out infinite;
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+
+        .hero-badge-float.badge-1 {
+            top: 8%;
+            right: 0;
+            animation-delay: 0.5s;
+        }
+
+        .hero-badge-float.badge-2 {
+            bottom: 8%;
+            left: 0;
+            animation-delay: 1s;
+        }
+
+        .hero-badge-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 15px rgba(217, 160, 33, 0.4);
+        }
+
+        .hero-badge-icon svg {
+            width: 22px;
+            height: 22px;
+            color: var(--color-primary-dark-green);
+            stroke-width: 2.5;
+        }
+
+        .hero-badge-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .hero-badge-value {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+        }
+
+        .hero-badge-label {
+            font-size: 0.72rem;
+            color: var(--gray-500);
+            font-weight: 600;
+        }
+
+        /* TRUST BAR */
+        .trust-bar {
+            padding: 32px 0;
+            background: var(--white);
+            border: none;
+        }
+
+        .trust-bar-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 32px 48px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-heading);
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+
+        .trust-item svg {
+            width: 22px;
+            height: 22px;
+            color: var(--color-secondary-green);
+            flex-shrink: 0;
+        }
+
+        /* SERVICES */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--r-lg);
+            padding: 40px 32px;
+            transition: var(--t-normal);
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--glass-shadow);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-secondary-green), var(--color-wheat-gold));
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: var(--t-normal);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            background: var(--glass-bg-strong);
+            box-shadow: 0 24px 60px rgba(14, 58, 79, 0.2);
+            border-color: rgba(243, 189, 56, 0.5);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: var(--r-md);
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            transition: var(--t-normal);
+            box-shadow: 0 8px 24px rgba(14, 58, 79, 0.2);
+        }
+
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+            color: var(--white);
+            stroke-width: 1.8;
+            transition: var(--t-fast);
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            transform: rotate(-5deg) scale(1.08);
+            box-shadow: 0 12px 32px rgba(217, 160, 33, 0.4);
+        }
+
+        .service-card:hover .service-icon svg {
+            color: var(--color-primary-dark-green);
+        }
+
+        .service-title {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+            margin-bottom: 12px;
+        }
+
+        .service-desc {
+            font-size: 0.95rem;
+            color: var(--gray-700);
+            line-height: 1.75;
+        }
+
+        /* ABOUT */
+        .about {
+            background: var(--color-background-cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image-wrap {
+            position: relative;
+            border-radius: var(--r-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            aspect-ratio: 4/3;
+        }
+
+        .about-image-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--t-slow);
+        }
+
+        .about-image-wrap:hover img {
+            transform: scale(1.05);
+        }
+
+        .about-badge {
+            position: absolute;
+            bottom: 24px;
+            right: 24px;
+            background: var(--glass-bg-strong);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            padding: 14px 22px;
+            border-radius: var(--r-md);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1px solid var(--glass-border);
+        }
+
+        .about-badge svg {
+            width: 24px;
+            height: 24px;
+            color: var(--color-secondary-green);
+        }
+
+        .about-badge-text {
+            font-family: var(--font-heading);
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+        }
+
+        .about-content .section-title {
+            text-align: right;
+        }
+
+        .about-content .section-desc {
+            text-align: right;
+            margin: 0 0 24px;
+        }
+
+        .about-text {
+            font-size: 1rem;
+            color: var(--gray-700);
+            line-height: 1.85;
+            margin-bottom: 16px;
+        }
+
+        .about-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .about-list-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 18px;
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--r-md);
+            box-shadow: var(--glass-shadow);
+            transition: var(--t-fast);
+        }
+
+        .about-list-item:hover {
+            transform: translateX(-8px);
+            background: var(--glass-bg-strong);
+            box-shadow: 0 12px 40px rgba(14, 58, 79, 0.15);
+        }
+
+        .about-list-item .check {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(217, 160, 33, 0.3);
+        }
+
+        .about-list-item .check svg {
+            width: 16px;
+            height: 16px;
+            color: var(--color-primary-dark-green);
+            stroke-width: 3;
+        }
+
+        .about-list-item span {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--color-primary-dark-green);
+        }
+
+        /* WHY US */
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .why-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--r-lg);
+            padding: 32px 28px;
+            transition: var(--t-normal);
+            position: relative;
+            box-shadow: var(--glass-shadow);
+        }
+
+        .why-card:hover {
+            border-color: rgba(243, 189, 56, 0.5);
+            box-shadow: 0 20px 50px rgba(14, 58, 79, 0.15);
+            transform: translateY(-4px);
+            background: var(--glass-bg-strong);
+        }
+
+        .why-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+            border-radius: var(--r-md);
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            transition: var(--t-fast);
+            box-shadow: 0 8px 24px rgba(14, 58, 79, 0.2);
+        }
+
+        .why-card:hover .why-num {
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            color: var(--color-primary-dark-green);
+            transform: rotate(-5deg) scale(1.08);
+            box-shadow: 0 12px 32px rgba(217, 160, 33, 0.4);
+        }
+
+        .why-title {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-primary-dark-green);
+            margin-bottom: 10px;
+        }
+
+        .why-desc {
+            font-size: 0.92rem;
+            color: var(--gray-700);
+            line-height: 1.7;
+        }
+
+        /* STATS */
+        .stats {
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(243, 189, 56, 0.2), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .stats::after {
+            content: '';
+            position: absolute;
+            bottom: -150px;
+            left: -100px;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(122, 196, 224, 0.2), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 40px 24px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: var(--r-lg);
+            transition: var(--t-fast);
+        }
+
+        .stat-item:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-4px);
+            border-color: rgba(243, 189, 56, 0.4);
+        }
+
+        .stat-value {
+            font-family: var(--font-heading);
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 700;
+            color: var(--color-light-gold);
+            line-height: 1;
+            margin-bottom: 12px;
+            letter-spacing: -0.03em;
+            text-shadow: 0 4px 20px rgba(243, 189, 56, 0.3);
+        }
+
+        .stat-label {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.9);
+        }
+
+        /* GALLERY */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: var(--r-lg);
+            overflow: hidden;
+            aspect-ratio: 1;
+            cursor: pointer;
+            transition: var(--t-normal);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--t-slow);
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(14, 58, 79, 0.6), transparent 60%);
+            opacity: 0;
+            transition: var(--t-fast);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        /* COMPANY INFO CARD (بيانات الشركة الرسمية) */
+        .company-info-section {
+            padding: 60px 0;
+            background: var(--white);
+        }
+
+        .company-info-card {
+            position: relative;
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            border-radius: var(--r-xl);
+            padding: 60px 40px;
+            color: var(--white);
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(14, 58, 79, 0.3);
+        }
+
+        .company-info-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(243, 189, 56, 0.25), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .company-info-card::after {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            left: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(122, 196, 224, 0.2), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .company-info-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .company-info-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .company-info-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            border-radius: var(--r-lg);
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            margin-bottom: 20px;
+            border: 2px solid rgba(243, 189, 56, 0.4);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+        }
+
+        .company-info-icon svg {
+            width: 40px;
+            height: 40px;
+            color: var(--color-light-gold);
+            stroke-width: 2;
+        }
+
+        .company-info-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 8px;
+        }
+
+        .company-info-subtitle {
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.85);
+            font-weight: 500;
+        }
+
+        .company-info-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .company-info-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 24px;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: var(--r-md);
+            transition: var(--t-fast);
+        }
+
+        .company-info-item:hover {
+            background: rgba(255,255,255,0.14);
+            transform: translateX(-4px);
+            border-color: rgba(243, 189, 56, 0.4);
+        }
+
+        .company-info-item-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 6px 20px rgba(217, 160, 33, 0.4);
+        }
+
+        .company-info-item-icon svg {
+            width: 22px;
+            height: 22px;
+            color: var(--color-primary-dark-green);
+            stroke-width: 2.2;
+        }
+
+        .company-info-item-text {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            flex: 1;
+            min-width: 0;
+        }
+
+        .company-info-item-label {
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: rgba(255,255,255,0.75);
+            letter-spacing: 0.02em;
+        }
+
+        .company-info-item-value {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--white);
+            word-break: break-word;
+            direction: ltr;
+            text-align: right;
+        }
+
+        /* CONTACT */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            max-width: 640px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 22px 24px;
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            -webkit-backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--r-lg);
+            transition: var(--t-normal);
+            box-shadow: var(--glass-shadow);
+        }
+
+        .contact-item:hover {
+            border-color: rgba(243, 189, 56, 0.5);
+            box-shadow: 0 20px 50px rgba(14, 58, 79, 0.15);
+            transform: translateY(-4px);
+            background: var(--glass-bg-strong);
+        }
+
+        .contact-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: var(--r-md);
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 8px 24px rgba(217, 160, 33, 0.35);
+        }
+
+        .contact-icon svg {
+            width: 26px;
+            height: 26px;
+            color: var(--color-primary-dark-green);
+            stroke-width: 2;
+        }
+
+        .contact-text {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 0;
+            flex: 1;
+        }
+
+        .contact-label {
+            font-family: var(--font-heading);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--gray-500);
+        }
+
+        .contact-value {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--color-primary-dark-green);
+            word-break: break-word;
+        }
+
+        .contact-phones {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .contact-phone-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .contact-phone-number {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--color-primary-dark-green);
+            direction: ltr;
+        }
+
+        .contact-phone-actions {
+            display: flex;
+            gap: 6px;
+            margin-right: auto;
+        }
+
+        .phone-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 12px;
+            border-radius: var(--r-full);
+            font-family: var(--font-heading);
+            font-size: 0.72rem;
+            font-weight: 600;
+            transition: var(--t-fast);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .phone-action-wa {
+            background: rgba(37, 211, 102, 0.15);
+            color: #128C4B;
+        }
+
+        .phone-action-wa:hover {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .phone-action-call {
+            background: rgba(14, 58, 79, 0.1);
+            color: var(--color-primary-dark-green);
+        }
+
+        .phone-action-call:hover {
+            background: var(--color-primary-dark-green);
+            color: var(--white);
+        }
+
+        .phone-action svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        /* MAP CTA BOX (بديل مربع الخريطة) */
+        .map-cta-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 340px;
+            background: linear-gradient(135deg, rgba(14, 58, 79, 0.05), rgba(217, 160, 33, 0.08));
+            border: 2px dashed rgba(217, 160, 33, 0.3);
+            border-radius: var(--r-lg);
+            padding: 40px 24px;
+            box-shadow: var(--shadow-lg);
+            transition: var(--t-normal);
+        }
+
+        .map-cta-box:hover {
+            border-color: rgba(217, 160, 33, 0.5);
+            background: linear-gradient(135deg, rgba(14, 58, 79, 0.08), rgba(217, 160, 33, 0.12));
+        }
+
+        .map-cta-box .btn {
+            width: 100%;
+            max-width: 420px;
+            padding: 22px 40px;
+            font-size: 1.1rem;
+            border-radius: var(--r-lg);
+        }
+
+        .map-cta-box .btn svg {
+            width: 26px;
+            height: 26px;
+        }
+
+        /* CTA */
+        .cta-section {
+            padding: 60px 0 100px;
+        }
+
+        .cta-card {
+            position: relative;
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            border-radius: var(--r-xl);
+            padding: 72px 40px;
+            text-align: center;
+            color: var(--white);
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(14, 58, 79, 0.25);
+        }
+
+        .cta-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(243, 189, 56, 0.2), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta-inner {
+            position: relative;
+            z-index: 1;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .cta-title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 16px;
+            line-height: 1.25;
+        }
+
+        .cta-desc {
+            font-size: 1.05rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: var(--color-primary-dark-green);
+            color: rgba(255,255,255,0.75);
+            padding: 72px 0 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--color-secondary-green), var(--color-wheat-gold), var(--color-sky-blue));
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            padding-bottom: 48px;
+        }
+
+        .footer-brand-logo {
+            height: 100px;
+            width: auto;
+            margin-bottom: 24px;
+            filter: drop-shadow(0 6px 24px rgba(243, 189, 56, 0.25));
+            transition: var(--t-fast);
+        }
+
+        .footer-brand-logo:hover {
+            transform: scale(1.05);
+        }
+
+        .footer-brand .logo-text {
+            margin-bottom: 16px;
+        }
+
+        .footer-brand .logo-name {
+            color: var(--white);
+            font-size: 1.5rem;
+        }
+
+        .footer-brand .logo-name span {
+            color: var(--color-light-gold);
+        }
+
+        .footer-brand .logo-tag {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.85rem;
+        }
+
+        .footer-about {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: rgba(255,255,255,0.75);
+        }
+
+        .footer-col-title {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            position: relative;
+        }
+
+        .footer-col-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--color-wheat-gold), var(--color-light-gold));
+            border-radius: 3px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.92rem;
+            color: rgba(255,255,255,0.75);
+            transition: var(--t-fast);
+        }
+
+        .footer-link:hover {
+            color: var(--color-light-gold);
+            transform: translateX(-4px);
+        }
+
+        .footer-link svg {
+            width: 16px;
+            height: 16px;
+            color: var(--color-wheat-gold);
+            flex-shrink: 0;
+        }
+
+        .footer-phones {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .footer-phone-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .footer-phone-number {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.85);
+            font-weight: 600;
+            direction: ltr;
+        }
+
+        .footer-phone-number svg {
+            width: 14px;
+            height: 14px;
+            color: var(--color-wheat-gold);
+        }
+
+        .footer-phone-actions {
+            display: flex;
+            gap: 5px;
+        }
+
+        .footer-phone-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: var(--r-full);
+            transition: var(--t-fast);
+            text-decoration: none;
+        }
+
+        .footer-phone-btn.wa {
+            background: rgba(37, 211, 102, 0.15);
+            color: #25D366;
+        }
+
+        .footer-phone-btn.wa:hover {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .footer-phone-btn.call {
+            background: rgba(255,255,255,0.08);
+            color: rgba(255,255,255,0.8);
+        }
+
+        .footer-phone-btn.call:hover {
+            background: var(--color-wheat-gold);
+            color: var(--color-primary-dark-green);
+        }
+
+        .footer-phone-btn svg {
+            width: 14px;
+            height: 14px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 24px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+            text-align: center;
+            font-size: 0.85rem;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-btn {
+            width: 46px;
+            height: 46px;
+            border-radius: var(--r-md);
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--t-fast);
+            border: 1px solid rgba(255,255,255,0.12);
+        }
+
+        .social-btn:hover {
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(217, 160, 33, 0.4);
+        }
+
+        .social-btn svg {
+            width: 22px;
+            height: 22px;
+            color: var(--white);
+            transition: var(--t-fast);
+        }
+
+        .social-btn:hover svg {
+            color: var(--color-primary-dark-green);
+        }
+
+        /* FLOATING BUTTONS */
+        .float-buttons {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 900;
+        }
+
+        .float-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: var(--r-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+            transition: var(--t-fast);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .float-btn svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        .float-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+        }
+
+        .float-whatsapp {
+            background: linear-gradient(135deg, #25D366, #128C4B);
+            color: var(--white);
+        }
+
+        .float-call {
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            color: var(--white);
+        }
+
+        .float-lang {
+            background: rgba(255,255,255,0.85);
+            color: var(--color-primary-dark-green);
+            border: 2px solid rgba(243, 189, 56, 0.4);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .float-lang:hover {
+            background: linear-gradient(135deg, var(--color-wheat-gold), var(--color-light-gold));
+            color: var(--color-primary-dark-green);
+        }
+
+        .back-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 56px;
+            height: 56px;
+            border-radius: var(--r-md);
+            background: linear-gradient(135deg, var(--color-primary-dark-green), var(--color-secondary-green));
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 40px rgba(14, 58, 79, 0.3);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: var(--t-fast);
+            z-index: 900;
+        }
+
+        .back-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-top:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 50px rgba(14, 58, 79, 0.4);
+        }
+
+        .back-top svg {
+            width: 26px;
+            height: 26px;
+        }
+
+        /* ANIMATIONS */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+
+        /* LIGHTBOX */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(14, 58, 79, 0.95);
+            backdrop-filter: blur(10px);
+            cursor: pointer;
+        }
+
+        .lightbox-content {
+            position: relative;
+            z-index: 1;
+            max-width: 90vw;
+            max-height: 90vh;
+        }
+
+        .lightbox-img {
+            max-width: 90vw;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: var(--r-md);
+            box-shadow: 0 40px 100px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -56px;
+            left: 0;
+            width: 48px;
+            height: 48px;
+            border-radius: var(--r-md);
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--t-fast);
+        }
+
+        .lightbox-close:hover {
+            background: var(--color-wheat-gold);
+            color: var(--color-primary-dark-green);
+            transform: rotate(90deg);
+        }
+
+        .lightbox-close svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        /* RTL/LTR */
+        html[dir="ltr"] .float-buttons {
+            left: auto;
+            right: 20px;
+        }
+
+        html[dir="ltr"] .back-top {
+            right: auto;
+            left: 20px;
+        }
+
+        html[dir="ltr"] .lightbox-close {
+            left: auto;
+            right: 0;
+        }
+
+        html[dir="ltr"] .btn-primary:hover svg {
+            transform: translateX(4px);
+        }
+
+        html[dir="ltr"] .about-list-item:hover,
+        html[dir="ltr"] .footer-link:hover {
+            transform: translateX(8px);
+        }
+
+        html[dir="ltr"] .contact-phone-actions {
+            margin-right: 0;
+            margin-left: auto;
+        }
+
+        html[dir="ltr"] .company-info-item:hover {
+            transform: translateX(4px);
+        }
+
+        html[dir="ltr"] .company-info-item-value {
+            text-align: left;
+        }
+
+        /* RESPONSIVE - TABLET */
+        @media (min-width: 640px) {
+            .container { padding: 0 32px; }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 16px;
+            }
+
+            .company-info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .company-info-card {
+                padding: 72px 56px;
+            }
+
+            .cta-card {
+                padding: 88px 56px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .nav {
+                display: flex;
+            }
+            
+            .hamburger {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: none;
+            }
+
+            .header-cta {
+                display: inline-flex;
+            }
+
+            .hero-content {
+                text-align: right;
+            }
+
+            .hero-desc {
+                margin: 0 0 40px;
+            }
+
+            .hero-actions {
+                justify-content: flex-start;
+            }
+
+            .hero-inner {
+                grid-template-columns: 1.1fr 0.9fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+                align-items: stretch;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1.5fr 1fr 1fr;
+                gap: 60px;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: right;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            :root {
+                --section-y: 120px;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .why-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 20px;
+            }
+
+            .company-info-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+
+            .company-info-card {
+                padding: 90px 72px;
+            }
+
+            .cta-card {
+                padding: 110px 72px;
+            }
+        }
+
+        /* RESPONSIVE - MOBILE */
+        @media (max-width: 767px) {
+            :root {
+                --section-y: 64px;
+                --logo-size: 75px;
+                --header-height: 90px;
+                --header-height-scrolled: 80px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+
+            .logo {
+                gap: 10px;
+            }
+
+            .logo-name {
+                font-size: 1rem;
+            }
+
+            .logo-tag {
+                font-size: 0.68rem;
+            }
+
+            .mobile-menu {
+                top: var(--header-height);
+            }
+
+            .hero {
+                padding: 140px 0 80px;
+                min-height: auto;
+            }
+
+            .hero-visual-wrap {
+                max-width: 320px;
+            }
+
+            .hero-badge-float {
+                padding: 10px 14px;
+            }
+
+            .hero-badge-icon {
+                width: 36px;
+                height: 36px;
+            }
+
+            .hero-badge-icon svg {
+                width: 18px;
+                height: 18px;
+            }
+
+            .hero-badge-value {
+                font-size: 0.95rem;
+            }
+
+            .hero-badge-label {
+                font-size: 0.68rem;
+            }
+
+            .hero-actions .btn {
+                flex: 1 1 100%;
+                padding: 14px 24px;
+                font-size: 0.9rem;
+            }
+
+            .section-head {
+                margin-bottom: 40px;
+            }
+
+            .service-card,
+            .why-card {
+                padding: 28px 24px;
+            }
+
+            .service-icon {
+                width: 60px;
+                height: 60px;
+            }
+
+            .service-icon svg {
+                width: 28px;
+                height: 28px;
+            }
+
+            .company-info-card {
+                padding: 48px 24px;
+            }
+
+            .company-info-icon {
+                width: 68px;
+                height: 68px;
+            }
+
+            .company-info-icon svg {
+                width: 34px;
+                height: 34px;
+            }
+
+            .company-info-item {
+                padding: 16px 18px;
+                gap: 14px;
+            }
+
+            .company-info-item-icon {
+                width: 40px;
+                height: 40px;
+            }
+
+            .company-info-item-icon svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .company-info-item-value {
+                font-size: 1rem;
+                text-align: right;
+            }
+
+            .cta-card {
+                padding: 56px 28px;
+            }
+
+            .cta-buttons .btn {
+                flex: 1 1 100%;
+            }
+
+            .contact-item {
+                padding: 18px 20px;
+            }
+
+            .contact-icon {
+                width: 50px;
+                height: 50px;
+            }
+
+            .contact-icon svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .contact-phone-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 6px;
+            }
+
+            .contact-phone-actions {
+                margin-right: 0;
+            }
+
+            .map-cta-box {
+                min-height: 280px;
+            }
+
+            .map-cta-box .btn {
+                padding: 18px 28px;
+                font-size: 1rem;
+            }
+
+            .map-cta-box .btn svg {
+                width: 22px;
+                height: 22px;
+            }
+
+            .footer-brand-logo {
+                height: 90px;
+            }
+
+            .footer-brand .logo-name {
+                font-size: 1.3rem;
+            }
+
+            .float-buttons {
+                bottom: 16px;
+                left: 16px;
+                gap: 8px;
+            }
+
+            .float-btn,
+            .back-top {
+                width: 50px;
+                height: 50px;
+            }
+
+            .float-btn svg,
+            .back-top svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .back-top {
+                bottom: 16px;
+                right: 16px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            :root {
+                --header-height: 85px;
+                --header-height-scrolled: 75px;
+                --logo-size: 70px;
+            }
+
+            .container {
+                padding: 0 16px;
+            }
+
+            .logo-name {
+                font-size: 0.9rem;
+            }
+
+            .logo-tag {
+                font-size: 0.62rem;
+            }
+
+            .hero-visual-wrap {
+                max-width: 280px;
+            }
+
+            .company-info-item-value {
+                font-size: 0.92rem;
+            }
+
+            .footer-brand-logo {
+                height: 80px;
+            }
+        }
+
+        /* ACCESSIBILITY */
+        :focus-visible {
+            outline: 3px solid var(--color-wheat-gold);
+            outline-offset: 3px;
+            border-radius: var(--r-sm);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        ::selection {
+            background: var(--color-wheat-gold);
+            color: var(--color-primary-dark-green);
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--color-background-cream);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--color-secondary-green), var(--color-primary-dark-green));
+            border-radius: 5px;
+            border: 2px solid var(--color-background-cream);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-primary-dark-green);
+        }
+    .eyebrow::before{background:#B4322B}.section-title::after{content:"";display:block;width:56px;height:4px;margin:14px auto 0;border-radius:4px;background:#B4322B}
+</style>
+
+<style id="awsaj">
+:root{--font-heading:'Alexandria',sans-serif;--font-body:'Readex Pro',sans-serif;--r-sm:2px;--r-md:4px;--r-lg:6px;--r-xl:8px;--r-full:4px;--ink:#08222F;--sand:#F7F4EC;--berry:#0E3A4F;--fire:#D9A021}
+h1,h2,h3,h4{letter-spacing:0}
+.header,.header.scrolled{background:var(--berry);border-bottom:4px solid var(--fire)}
+.header .logo-name,.header .logo-name span,.header .logo-tag,.header .nav-link{color:var(--sand)}
+.header .nav-link:hover,.header .nav-link.active{background:none;box-shadow:inset 0 -3px var(--fire)}
+.header .logo img{filter:none;outline:0;height:64px}
+.header .lang-btn{background:none;color:var(--sand);border-color:var(--sand)}
+.header .btn-primary,.hamburger{background:var(--fire);box-shadow:none}
+.hero{background:var(--berry) linear-gradient(rgba(8,34,47,.55),rgba(8,34,47,.92)),url(j1.jpeg) center/cover;background-image:linear-gradient(rgba(8,34,47,.55),rgba(8,34,47,.92)),url(j1.jpeg);min-height:100vh;padding-top:130px;padding-bottom:70px}
+.hero-video,.hero-overlay,.hero-visual{display:none!important}
+.hero-inner{display:block!important;text-align:center}
+.hero-content{max-width:820px;margin:0 auto;text-align:center}
+.hero-title,.hero-title .accent{color:var(--sand);-webkit-text-fill-color:var(--sand);font-size:clamp(2.3rem,7vw,4.8rem);font-weight:800;line-height:1.4}
+.hero-desc{color:var(--sand);margin-inline:auto}
+.hero-eyebrow{background:var(--fire);color:#fff;border:0}
+.hero-actions{justify-content:center}
+.btn-primary,.btn-gold{background:var(--fire);color:#fff}
+.trust-bar{background:var(--fire);margin:0;padding:18px 0}
+.trust-bar-inner{background:none;border:0;box-shadow:none;backdrop-filter:none}
+.trust-item,.trust-item *{background:none;color:#fff!important;border:0;box-shadow:none}
+.eyebrow{display:none}
+.section-head{text-align:start;max-width:none;border-inline-start:8px solid var(--fire);padding-inline-start:22px}
+.section-desc{margin:0}
+.section-title::after{display:none}
+.service-card,.why-card,.company-info-item,.contact-item{background:#fff;border:0;border-radius:4px;box-shadow:none;backdrop-filter:none}
+.service-card{border-top:6px solid var(--berry);text-align:start}
+.service-card:nth-child(even){background:var(--berry);border-top-color:var(--fire)}
+.service-card:nth-child(even) .service-title,.service-card:nth-child(even) .service-desc{color:var(--sand)}
+.service-icon{background:var(--fire);color:#fff;border-radius:50% 50% 4px 4px}
+.about{background:#fff}
+.about-image-wrap img{border-radius:999px 999px 6px 6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+#why{background:var(--ink)}
+#why .section-title,#why .section-desc{color:var(--sand)}
+.why-card{background:transparent;border-top:2px solid var(--fire)}
+.why-title,.why-desc{color:var(--sand)}.why-num{color:var(--fire);-webkit-text-fill-color:var(--fire)}
+.stats{background:var(--fire)}.stats *{color:#fff!important;-webkit-text-fill-color:#fff}
+.gallery-grid{column-gap:6px;gap:6px}.gallery-item{border-radius:0}
+.company-info-card{background:var(--sand);border:2px solid var(--berry);box-shadow:none}
+.cta-card{background:var(--berry);border-radius:6px}
+.footer{background:var(--ink)}
+</style>
+<style id="info-fix">
+.company-info-card{background:#0E3A4F!important;border:2px solid #D9A021!important}
+.company-info-card::before,.company-info-card::after{display:none!important}
+.company-info-title,.company-info-subtitle{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.company-info-item{background:#fff!important;border:0!important;opacity:1!important}
+.company-info-item-label{color:#4A5A63!important;-webkit-text-fill-color:#4A5A63!important;opacity:1!important}
+.company-info-item-value{color:#0E3A4F!important;-webkit-text-fill-color:#0E3A4F!important;font-weight:700;opacity:1!important}
+.company-info-icon,.company-info-item-icon{background:#D9A021!important;color:#08222F!important}
+.company-info-icon svg,.company-info-item-icon svg{stroke:#08222F!important}
+</style>
+<style id="hero-video-on">
+.hero{position:relative;overflow:hidden;background:#08222F!important}
+.hero-video{display:block!important;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.hero-overlay{display:block!important;position:absolute;inset:0;background:linear-gradient(rgba(8,34,47,.45),rgba(8,34,47,.8))!important}
+.hero-inner{position:relative;z-index:2}
+</style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="شركة العوسج الجديد">
+                <img src="logo.svg" alt="شعار شركة العوسج الجديد">
+                <div class="logo-text">
+                    <span class="logo-name">العوسج <span>الجديد</span></span>
+                    <span class="logo-tag">لصناعة الأعلاف</span>
+                </div>
+            </a>
+
+            <nav class="nav" aria-label="القائمة الرئيسية">
+                <a href="#home" class="nav-link active" data-nav="home">الرئيسية</a>
+                <a href="#services" class="nav-link" data-nav="services">خدماتنا</a>
+                <a href="#about" class="nav-link" data-nav="about">من نحن</a>
+                <a href="#gallery" class="nav-link" data-nav="gallery">معرض الصور</a>
+                <a href="#contact" class="nav-link" data-nav="contact">تواصل معنا</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="lang-btn" id="langBtn" aria-label="تبديل اللغة">
+                    <span data-i18n="lang_btn">EN</span>
+                </button>
+                <a href="#contact" class="btn btn-primary header-cta">
+                    <span data-i18n="header_cta">تواصل معنا</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="القائمة" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#home" class="mobile-link active" data-nav="home">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span data-i18n="nav_home">الرئيسية</span>
+            </a>
+            <a href="#services" class="mobile-link" data-nav="services">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 6v6"/><path d="m4.22 4.22 4.24 4.24m3.08 3.08 4.24 4.24"/><path d="M1 12h6m6 0h6"/><path d="m4.22 19.78 4.24-4.24m3.08-3.08 4.24-4.24"/></svg>
+                <span data-i18n="nav_services">خدماتنا</span>
+            </a>
+            <a href="#about" class="mobile-link" data-nav="about">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                <span data-i18n="nav_about">من نحن</span>
+            </a>
+            <a href="#gallery" class="mobile-link" data-nav="gallery">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                <span data-i18n="nav_gallery">معرض الصور</span>
+            </a>
+            <a href="#contact" class="mobile-link" data-nav="contact">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span data-i18n="nav_contact">تواصل معنا</span>
+            </a>
+
+            <div class="mobile-contact">
+<a href="mailto:info@alawsaj.ly" class="mobile-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                    <span>info@alawsaj.ly</span>
+                </a>
+                <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="mobile-contact-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                    <span dir="ltr">0922230070</span>
+                </a>
+            </div>
+
+            <a href="#contact" class="btn btn-primary mobile-cta">
+                <span data-i18n="header_cta">تواصل معنا</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="j2.jpeg">
+                <source src="hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            
+            <div class="container hero-inner">
+                <div class="hero-content reveal">
+                    <div class="hero-eyebrow">
+                        <span class="dot"></span>
+                        <span data-i18n="hero_eyebrow">منذ عام 2017 في بنغازي</span>
+                    </div>
+                    
+                    <h1 class="hero-title" data-i18n="hero_title">أعلاف تصمد<br>معك كل المواسم</h1>
+                    
+                    <p class="hero-desc" data-i18n="hero_desc">نصنع أعلاف الأبقار والأغنام والدواجن في بنغازي، بخلطات متوازنة تناسب احتياج المربي الليبي.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#services" class="btn btn-gold">
+                            <span data-i18n="hero_btn_primary">تعرّف على منتجاتنا</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-glass">
+                            <span data-i18n="hero_btn_secondary">راسلنا</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-2">
+                    <div class="hero-visual-wrap">
+                        <div class="hero-visual-bg"></div>
+                        <img src="j2.jpeg" alt="العوسج الجديد" class="hero-visual-img" loading="eager">
+                        
+                        <div class="hero-badge-float badge-1">
+                            <div class="hero-badge-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg>
+                            </div>
+                            <div class="hero-badge-text">
+                                <span class="hero-badge-value">100%</span>
+                                <span class="hero-badge-label" data-i18n="hero_badge1">جودة طبيعية</span>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-badge-float badge-2">
+                            <div class="hero-badge-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                            </div>
+                            <div class="hero-badge-text">
+                                <span class="hero-badge-value" data-i18n="hero_badge2_value">موثوق</span>
+                                <span class="hero-badge-label" data-i18n="hero_badge2">منذ 2017</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BAR -->
+        <section class="trust-bar">
+            <div class="container">
+                <div class="trust-bar-inner">
+                    <div class="trust-item reveal">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                        <span data-i18n="trust_1">جودة مضمونة</span>
+                    </div>
+                    <div class="trust-item reveal reveal-delay-1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <span data-i18n="trust_2">تسليم سريع</span>
+                    </div>
+                    <div class="trust-item reveal reveal-delay-2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span data-i18n="trust_3">تغطية شاملة</span>
+                    </div>
+                    <div class="trust-item reveal reveal-delay-3">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <span data-i18n="trust_4">فريق محترف</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow" data-i18n="services_eyebrow">خدماتنا</span>
+                    <h2 class="section-title" data-i18n="services_title">منتجاتنا وخدماتنا</h2>
+                    <p class="section-desc" data-i18n="services_desc">من تجهيز الخلطة إلى وصولها إلى مزرعتك.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <h3 class="service-title" data-i18n="service1_title">أعلاف المواشي والدواجن</h3>
+                        <p class="service-desc" data-i18n="service1_desc">خلطات للتسمين والحليب والبيض، حسب نوع القطيع ومرحلة نموه.</p>
+                    </div>
+
+                    <div class="service-card reveal reveal-delay-1">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+                        </div>
+                        <h3 class="service-title" data-i18n="service2_title">الخلطات الخاصة</h3>
+                        <p class="service-desc" data-i18n="service2_desc">نجهّز تركيبة العلف وفق طلب المربي واحتياج قطيعه.</p>
+                    </div>
+
+                    <div class="service-card reveal reveal-delay-2">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+                        </div>
+                        <h3 class="service-title" data-i18n="service3_title">توريد المواد العلفية</h3>
+                        <p class="service-desc" data-i18n="service3_desc">الذرة والشعير والنخالة وغيرها من مكوّنات الأعلاف.</p>
+                    </div>
+
+                    <div class="service-card reveal reveal-delay-3">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                        </div>
+                        <h3 class="service-title" data-i18n="service4_title">التوصيل للمزارع</h3>
+                        <p class="service-desc" data-i18n="service4_desc">ننقل الطلبيات إلى المربين والتجار.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrap reveal">
+                        <img src="j3.jpeg" alt="عن العوسج الجديد" loading="lazy">
+                        <div class="about-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            <span class="about-badge-text" data-i18n="about_badge">تأسست 2017</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal reveal-delay-1">
+                        <span class="eyebrow" data-i18n="about_eyebrow">من نحن</span>
+                        <h2 class="section-title" data-i18n="about_title">شركة العوسج الجديد</h2>
+                        <p class="section-desc" data-i18n="about_desc">اسمنا من شجيرة العوسج التي تثبت في الأرض الجافة وتثمر.</p>
+                        <p class="about-text" data-i18n="about_p1">تأسست شركة العوسج الجديد لصناعة الأعلاف في 11/4/2017، ومقرها سيدي فرج في بنغازي.</p>
+                        
+                        <div class="about-list">
+                            <div class="about-list-item">
+                                <div class="check">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span data-i18n="about_list1">أعلاف المواشي والدواجن</span>
+                            </div>
+                            <div class="about-list-item">
+                                <div class="check">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span data-i18n="about_list2">خلطات حسب الطلب</span>
+                            </div>
+                            <div class="about-list-item">
+                                <div class="check">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                                </div>
+                                <span data-i18n="about_list3">مواد علفية</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY US -->
+        <section class="section" id="why">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow" data-i18n="why_eyebrow">لماذا نحن؟</span>
+                    <h2 class="section-title" data-i18n="why_title">لماذا يختارنا المربّون</h2>
+                    <p class="section-desc" data-i18n="why_desc">ما نلتزم به في كل طلبية.</p>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-num">01</div>
+                        <h3 class="why-title" data-i18n="why1_title">خلطة متوازنة</h3>
+                        <p class="why-desc" data-i18n="why1_desc">نسب مدروسة تناسب كل نوع ومرحلة.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-1">
+                        <div class="why-num">02</div>
+                        <h3 class="why-title" data-i18n="why2_title">مواد منتقاة</h3>
+                        <p class="why-desc" data-i18n="why2_desc">نفحص المكوّنات قبل دخولها خط الإنتاج.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-2">
+                        <div class="why-num">03</div>
+                        <h3 class="why-title" data-i18n="why3_title">قريبون منك</h3>
+                        <p class="why-desc" data-i18n="why3_desc">مقرنا في سيدي فرج ببنغازي.</p>
+                    </div>
+                    <div class="why-card reveal reveal-delay-3">
+                        <div class="why-num">04</div>
+                        <h3 class="why-title" data-i18n="why4_title">تواصل مباشر</h3>
+                        <p class="why-desc" data-i18n="why4_desc">هاتف وواتساب للطلب والاستفسار.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="section stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item reveal">
+                        <div class="stat-value" data-count="100">0%</div>
+                        <div class="stat-label" data-i18n="stat1">جودة مضمونة</div>
+                    </div>
+                    <div class="stat-item reveal reveal-delay-1">
+                        <div class="stat-value" data-count="2017">0</div>
+                        <div class="stat-label" data-i18n="stat3">سنة التأسيس</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow" data-i18n="gallery_eyebrow">معرض الصور</span>
+                    <h2 class="section-title" data-i18n="gallery_title">من عالم العوسج</h2>
+                    <p class="section-desc" data-i18n="gallery_desc">صور من مراحل العمل والمنتجات.</p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- COMPANY INFO (بيانات الشركة الرسمية) -->
+        <section class="company-info-section">
+            <div class="container">
+                <div class="company-info-card reveal">
+                    <div class="company-info-content">
+                        <div class="company-info-header">
+                            <div class="company-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                            </div>
+                            <h2 class="company-info-title" data-i18n="company_info_title">بيانات الشركة الرسمية</h2>
+                            <p class="company-info-subtitle" data-i18n="company_info_subtitle">السجل التجاري والبيانات الرسمية المعتمدة</p>
+                        </div>
+
+                        <div class="company-info-grid">
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="12" y1="1" x2="12" y2="23"/>
+                                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_capital_label">رأس المال</span>
+                                    <span class="company-info-item-value" data-i18n="company_info_capital_value">30,000,000 دينار ليبي</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                        <line x1="16" y1="2" x2="16" y2="6"/>
+                                        <line x1="8" y1="2" x2="8" y2="6"/>
+                                        <line x1="3" y1="10" x2="21" y2="10"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_reg_label">رقم السجل التجاري</span>
+                                    <span class="company-info-item-value">8955-172</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <polyline points="12 6 12 12 16 14"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_date_label">تاريخ التأسيس</span>
+                                    <span class="company-info-item-value">11/4/2017</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                        <path d="m9 12 2 2 4-4"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_license_label">رقم الرخصة التجارية</span>
+                                    <span class="company-info-item-value">8955-2026</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 12l2 2 4-4"/>
+                                        <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c1.66 0 3.22.45 4.58 1.24"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_tax_label">الرقم الضريبي</span>
+                                    <span class="company-info-item-value">10568 - بنغازي</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18"/>
+                                        <path d="M5 21V7l7-4 7 4v14"/>
+                                        <path d="M9 21v-6h6v6"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_chamber_label">رقم القيد بالغرفة التجارية</span>
+                                    <span class="company-info-item-value">79337-15171</span>
+                                </div>
+                            </div>
+
+                            <div class="company-info-item">
+                                <div class="company-info-item-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18"/>
+                                        <path d="M5 21V7l7-4 7 4v14"/>
+                                        <path d="M9 21v-6h6v6"/>
+                                    </svg>
+                                </div>
+                                <div class="company-info-item-text">
+                                    <span class="company-info-item-label" data-i18n="company_info_industry_label">رقم السجل الصناعي</span>
+                                    <span class="company-info-item-value">473</span>
+                                </div>
+                            </div>
+<div class="company-info-item"><div class="company-info-item-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div class="company-info-item-text"><span class="company-info-item-label" data-i18n="contact_email_label">البريد الإلكتروني</span><a class="company-info-item-value" dir="ltr" href="mailto:info@alawsaj.ly">info@alawsaj.ly</a></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow" data-i18n="contact_eyebrow">تواصل معنا</span>
+                    <h2 class="section-title" data-i18n="contact_title">نحن هنا لخدمتك</h2>
+                    <p class="section-desc" data-i18n="contact_desc">فريقنا جاهز للإجابة على استفساراتك في أي وقت.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+<a href="mailto:info@alawsaj.ly" class="mobile-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                    <span>info@alawsaj.ly</span>
+                </a>
+
+                        <div class="contact-item reveal reveal-delay-1">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label" data-i18n="contact_whatsapp_label">واتساب / هاتف</span>
+                                <div class="contact-phones">
+                                    <div class="contact-phone-row">
+                                        <span class="contact-phone-number">0922230070</span>
+                                        <div class="contact-phone-actions">
+                                            <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="phone-action phone-action-wa" aria-label="واتساب">
+                                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                                                <span>واتساب</span>
+                                            </a>
+                                            <a href="tel:0922230070" class="phone-action phone-action-call" aria-label="اتصال">
+                                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                                <span>اتصال</span>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="contact-phone-row">
+                                        
+                                        <div class="contact-phone-actions">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item reveal reveal-delay-2">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="contact-text">
+                                <span class="contact-label" data-i18n="contact_address_label">العنوان</span>
+                                <span class="contact-value" data-i18n="contact_address">بنغازي - سيدي فرج</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MAP CTA BOX (بديل مربع الخريطة - زر فقط) -->
+                    <div class="map-cta-box reveal reveal-delay-1">
+                        <a href="https://maps.app.goo.gl/sSbDk925CLbMaVDV9" target="_blank" rel="noopener" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span data-i18n="map_btn">عرض الموقع على الخريطة</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <div class="cta-inner">
+                        <h2 class="cta-title" data-i18n="cta_title">تحتاج أعلافاً لقطيعك؟</h2>
+                        <p class="cta-desc" data-i18n="cta_desc">أرسل لنا نوع القطيع والكمية المطلوبة عبر واتساب.</p>
+                        <div class="cta-buttons">
+<a href="mailto:info@alawsaj.ly" class="btn btn-glass">
+                                <span data-i18n="cta_btn_email">أرسل بريدًا</span>
+                            </a>
+                            <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="btn btn-gold">
+                                <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                                <span data-i18n="cta_btn_whatsapp">تواصل عبر واتساب</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.svg" alt="العوسج الجديد" class="footer-brand-logo">
+                    <div class="logo-text">
+                        <span class="logo-name">العوسج <span>الجديد</span></span>
+                        <span class="logo-tag">لصناعة الأعلاف</span>
+                    </div>
+                    <p class="footer-about" data-i18n="footer_about">شركة العوسج الجديد لصناعة الأعلاف، سيدي فرج - بنغازي.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title" data-i18n="footer_links">روابط سريعة</h4>
+                    <div class="footer-links">
+                        <a href="#home" class="footer-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            <span data-i18n="nav_home">الرئيسية</span>
+                        </a>
+                        <a href="#services" class="footer-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            <span data-i18n="nav_services">خدماتنا</span>
+                        </a>
+                        <a href="#about" class="footer-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            <span data-i18n="nav_about">من نحن</span>
+                        </a>
+                        <a href="#gallery" class="footer-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            <span data-i18n="nav_gallery">معرض الصور</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-col-title" data-i18n="footer_contact">تواصل معنا</h4>
+                    <div class="footer-links">
+<a href="mailto:info@alawsaj.ly" class="footer-link">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                            <span>info@alawsaj.ly</span>
+                        </a>
+
+                        <div class="footer-phones">
+                            <div class="footer-phone-row">
+                                <span class="footer-phone-number">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    0922230070
+                                </span>
+                                <div class="footer-phone-actions">
+                                    <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="footer-phone-btn wa" aria-label="واتساب">
+                                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                                    </a>
+                                    <a href="tel:0922230070" class="footer-phone-btn call" aria-label="اتصال">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="footer-phone-row">
+                                <span class="footer-phone-number">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    
+                                </span>
+                                <div class="footer-phone-actions">
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://maps.app.goo.gl/sSbDk925CLbMaVDV9" target="_blank" rel="noopener" class="footer-link" style="margin-top: 12px;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span data-i18n="contact_address">بنغازي - سيدي فرج</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-i18n="footer_copyright">© 2026 شركة العوسج الجديد لصناعة الأعلاف. جميع الحقوق محفوظة.</p>
+                <div class="footer-social">
+                    <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="social-btn" aria-label="واتساب">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <div class="float-buttons">
+        <a href="https://wa.me/218922230070" target="_blank" rel="noopener" class="float-btn float-whatsapp" aria-label="واتساب">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.89.53 3.66 1.44 5.18L2 22l4.99-1.31A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+        </a>
+        <a href="tel:0922230070" class="float-btn float-call" aria-label="اتصال">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <button class="float-btn float-lang" id="langFloatBtn" aria-label="اللغة">
+            <span data-i18n="lang_btn_float">EN</span>
+        </button>
+    </div>
+
+    <button class="back-top" id="backTop" aria-label="العودة للأعلى">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <div class="lightbox-overlay" id="lightboxOverlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+        </div>
+    </div>
+
+    <script>
+        const translations = {
+            ar: {
+                company_info_industry_label: 'رقم السجل الصناعي',
+                lang_btn: 'EN',
+                lang_btn_float: 'EN',
+                header_cta: 'تواصل معنا',
+                nav_home: 'الرئيسية',
+                nav_services: 'خدماتنا',
+                nav_about: 'من نحن',
+                nav_gallery: 'معرض الصور',
+                nav_contact: 'تواصل معنا',
+                hero_eyebrow: 'منذ عام 2017 في بنغازي',
+                hero_title: 'أعلاف تصمد<br>معك كل المواسم',
+                hero_desc: 'نصنع أعلاف الأبقار والأغنام والدواجن في بنغازي، بخلطات متوازنة تناسب احتياج المربي الليبي.',
+                hero_btn_primary: 'تعرّف على منتجاتنا',
+                hero_btn_secondary: 'راسلنا',
+                hero_badge1: 'جودة طبيعية',
+                hero_badge2: 'منذ 2017',
+                hero_badge2_value: 'موثوق',
+                trust_1: 'جودة مضمونة',
+                trust_2: 'تسليم سريع',
+                trust_3: 'تغطية شاملة',
+                trust_4: 'فريق محترف',
+                services_eyebrow: 'خدماتنا',
+                services_title: 'منتجاتنا وخدماتنا',
+                services_desc: 'من تجهيز الخلطة إلى وصولها إلى مزرعتك.',
+                service1_title: 'أعلاف المواشي والدواجن',
+                service1_desc: 'خلطات للتسمين والحليب والبيض، حسب نوع القطيع ومرحلة نموه.',
+                service2_title: 'الخلطات الخاصة',
+                service2_desc: 'نجهّز تركيبة العلف وفق طلب المربي واحتياج قطيعه.',
+                service3_title: 'توريد المواد العلفية',
+                service3_desc: 'الذرة والشعير والنخالة وغيرها من مكوّنات الأعلاف.',
+                service4_title: 'التوصيل للمزارع',
+                service4_desc: 'ننقل الطلبيات إلى المربين والتجار.',
+                about_eyebrow: 'من نحن',
+                about_title: 'شركة العوسج الجديد',
+                about_desc: 'اسمنا من شجيرة العوسج التي تثبت في الأرض الجافة وتثمر.',
+                about_badge: 'تأسست 2017',
+                about_p1: 'تأسست شركة العوسج الجديد لصناعة الأعلاف في 11/4/2017، ومقرها سيدي فرج في بنغازي.',
+                about_list1: 'أعلاف المواشي والدواجن',
+                about_list2: 'خلطات حسب الطلب',
+                about_list3: 'مواد علفية',
+                why_eyebrow: 'لماذا نحن؟',
+                why_title: 'لماذا يختارنا المربّون',
+                why_desc: 'ما نلتزم به في كل طلبية.',
+                why1_title: 'خلطة متوازنة',
+                why1_desc: 'نسب مدروسة تناسب كل نوع ومرحلة.',
+                why2_title: 'مواد منتقاة',
+                why2_desc: 'نفحص المكوّنات قبل دخولها خط الإنتاج.',
+                why3_title: 'قريبون منك',
+                why3_desc: 'مقرنا في سيدي فرج ببنغازي.',
+                why4_title: 'تواصل مباشر',
+                why4_desc: 'هاتف وواتساب للطلب والاستفسار.',
+                stat1: 'جودة مضمونة',
+                stat3: 'سنة التأسيس',
+                gallery_eyebrow: 'معرض الصور',
+                gallery_title: 'من عالم العوسج',
+                gallery_desc: 'صور من مراحل العمل والمنتجات.',
+                company_info_title: 'بيانات الشركة الرسمية',
+                company_info_subtitle: 'السجل التجاري والبيانات الرسمية المعتمدة',
+                company_info_capital_label: 'رأس المال',
+                company_info_capital_value: '30,000,000 دينار ليبي',
+                company_info_reg_label: 'رقم السجل التجاري',
+                company_info_date_label: 'تاريخ التأسيس',
+                company_info_license_label: 'رقم الرخصة التجارية',
+                company_info_tax_label: 'الرقم الضريبي',
+                company_info_chamber_label: 'رقم القيد بالغرفة التجارية',
+                contact_eyebrow: 'تواصل معنا',
+                contact_title: 'نحن هنا لخدمتك',
+                contact_desc: 'فريقنا جاهز للإجابة على استفساراتك في أي وقت.',
+                contact_email_label: 'البريد الإلكتروني',
+                contact_whatsapp_label: 'واتساب / هاتف',
+                contact_address_label: 'العنوان',
+                contact_address: 'بنغازي - سيدي فرج',
+                cta_title: 'تحتاج أعلافاً لقطيعك؟',
+                cta_desc: 'أرسل لنا نوع القطيع والكمية المطلوبة عبر واتساب.',
+                cta_btn_whatsapp: 'تواصل عبر واتساب',
+                cta_btn_email: 'أرسل بريدًا',
+                footer_about: 'شركة العوسج الجديد لصناعة الأعلاف، سيدي فرج - بنغازي.',
+                footer_links: 'روابط سريعة',
+                footer_contact: 'تواصل معنا',
+                footer_copyright: '© 2026 شركة العوسج الجديد لصناعة الأعلاف. جميع الحقوق محفوظة.',
+                map_btn: 'عرض الموقع على الخريطة'
+            },
+            en: {
+                company_info_industry_label: 'Industrial Registry No.',
+                lang_btn: 'عربي',
+                lang_btn_float: 'عربي',
+                header_cta: 'Contact Us',
+                nav_home: 'Home',
+                nav_services: 'Services',
+                nav_about: 'About',
+                nav_gallery: 'Gallery',
+                nav_contact: 'Contact',
+                hero_eyebrow: 'In Benghazi since 2017',
+                hero_title: 'Feed that stands by you<br>every season',
+                hero_desc: 'We make balanced cattle, sheep and poultry feed in Benghazi for Libyan breeders.',
+                hero_btn_primary: 'See our products',
+                hero_btn_secondary: 'Message us',
+                hero_badge1: 'Natural Quality',
+                hero_badge2: 'Since 2017',
+                hero_badge2_value: 'Trusted',
+                trust_1: 'Guaranteed Quality',
+                trust_2: 'Fast Delivery',
+                trust_3: 'Full Coverage',
+                trust_4: 'Professional Team',
+                services_eyebrow: 'Our Services',
+                services_title: 'Products and services',
+                services_desc: 'From preparing the mix to your farm.',
+                service1_title: 'Livestock and poultry feed',
+                service1_desc: 'Mixes for fattening, milk and eggs, by herd type and growth stage.',
+                service2_title: 'Custom mixes',
+                service2_desc: 'Feed formulas prepared to the breeder’s request.',
+                service3_title: 'Feed ingredients',
+                service3_desc: 'Corn, barley, bran and other ingredients.',
+                service4_title: 'Farm delivery',
+                service4_desc: 'We deliver orders to breeders and traders.',
+                about_eyebrow: 'About Us',
+                about_title: 'Al-Awsaj Al-Jadeed',
+                about_desc: 'Named after the boxthorn, a shrub that holds and bears fruit in dry land.',
+                about_badge: 'Established 2017',
+                about_p1: 'Al-Awsaj Al-Jadeed Feed Industry was founded on 11 April 2017 in Sidi Faraj, Benghazi.',
+                about_list1: 'Livestock feed',
+                about_list2: 'Custom feed mixes',
+                about_list3: 'Feed ingredients',
+                why_eyebrow: 'Why Us?',
+                why_title: 'Why breeders choose us',
+                why_desc: 'What we commit to in every order.',
+                why1_title: 'Balanced mix',
+                why1_desc: 'Ratios suited to each animal and stage.',
+                why2_title: 'Selected materials',
+                why2_desc: 'Ingredients are checked before production.',
+                why3_title: 'Close to you',
+                why3_desc: 'Based in Sidi Faraj, Benghazi.',
+                why4_title: 'Direct contact',
+                why4_desc: 'Phone and WhatsApp for orders.',
+                stat1: 'Guaranteed Quality',
+                stat3: 'Establishment Year',
+                gallery_eyebrow: 'Gallery',
+                gallery_title: 'From Al-Awsaj',
+                gallery_desc: 'Our work and products.',
+                company_info_title: 'Official Company Data',
+                company_info_subtitle: 'Commercial Register and Official Certified Data',
+                company_info_capital_label: 'Capital',
+                company_info_capital_value: '30,000,000 Libyan Dinars',
+                company_info_reg_label: 'Commercial Register No.',
+                company_info_date_label: 'Establishment Date',
+                company_info_license_label: 'Commercial License No.',
+                company_info_tax_label: 'Tax Number',
+                company_info_chamber_label: 'Chamber of Commerce Reg. No.',
+                contact_eyebrow: 'Contact',
+                contact_title: 'We Are Here to Serve You',
+                contact_desc: 'Our team is ready to answer your inquiries anytime.',
+                contact_email_label: 'Email',
+                contact_whatsapp_label: 'WhatsApp / Phone',
+                contact_address_label: 'Address',
+                contact_address: 'Benghazi - Sidi Faraj',
+                cta_title: 'Need feed for your herd?',
+                cta_desc: 'Send us your herd type and quantity on WhatsApp.',
+                cta_btn_whatsapp: 'Contact on WhatsApp',
+                cta_btn_email: 'Send an Email',
+                footer_about: 'Al-Awsaj Al-Jadeed Feed Industry, Sidi Faraj, Benghazi.',
+                footer_links: 'Quick Links',
+                footer_contact: 'Contact Us',
+                footer_copyright: '© 2026 Al-Awsaj Al-Jadeed Feed Industry. All rights reserved.',
+                map_btn: 'View on Map'
+            }
+        };
+
+        let currentLang = localStorage.getItem('awsaj_lang') || 'ar';
+        const galleryImages = ['j1.jpeg','j2.jpeg','j3.jpeg','j4.jpeg','j5.jpeg','j6.jpeg','j8.jpeg'];
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('awsaj_lang', lang);
+            const html = document.documentElement;
+            html.setAttribute('lang', lang);
+            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+        }
+
+        function toggleLanguage() {
+            setLanguage(currentLang === 'ar' ? 'en' : 'ar');
+        }
+
+        function initHeader() {
+            const header = document.getElementById('header');
+            const hamburger = document.getElementById('hamburger');
+            const mobileMenu = document.getElementById('mobileMenu');
+
+            window.addEventListener('scroll', () => {
+                header.classList.toggle('scrolled', window.scrollY > 20);
+            }, { passive: true });
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+                hamburger.setAttribute('aria-expanded', hamburger.classList.contains('active'));
+            });
+
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        function initActiveNav() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('[data-nav]');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const top = section.offsetTop - 140;
+                    if (window.scrollY >= top) current = section.getAttribute('id');
+                });
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-nav') === current) link.classList.add('active');
+                });
+            }, { passive: true });
+        }
+
+        function initGallery() {
+            const grid = document.getElementById('galleryGrid');
+            if (!grid) return;
+            galleryImages.forEach((img, i) => {
+                const item = document.createElement('div');
+                item.className = 'gallery-item reveal';
+                if (i % 4 === 1) item.classList.add('reveal-delay-1');
+                if (i % 4 === 2) item.classList.add('reveal-delay-2');
+                if (i % 4 === 3) item.classList.add('reveal-delay-3');
+                item.innerHTML = `<img src="${img}" alt="صورة ${i + 1}" loading="lazy">`;
+                item.addEventListener('click', () => openLightbox(i));
+                grid.appendChild(item);
+            });
+        }
+
+        function openLightbox(index) {
+            const lightbox = document.getElementById('lightbox');
+            document.getElementById('lightboxImg').src = galleryImages[index];
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function initLightbox() {
+            document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+            document.getElementById('lightboxOverlay').addEventListener('click', closeLightbox);
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeLightbox();
+            });
+        }
+
+        function initReveal() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        }
+
+        function initCounters() {
+            const counters = document.querySelectorAll('[data-count]');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.getAttribute('data-count'));
+                        const duration = 1800;
+                        const start = performance.now();
+                        function update(now) {
+                            const progress = Math.min((now - start) / duration, 1);
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            let value = Math.floor(eased * target).toLocaleString();
+                            if (target === 100) value += '%';
+                            el.textContent = value;
+                            if (progress < 1) requestAnimationFrame(update);
+                            else {
+                                el.textContent = target === 100 ? '100%' : target.toLocaleString();
+                            }
+                        }
+                        requestAnimationFrame(update);
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.5 });
+            counters.forEach(c => observer.observe(c));
+        }
+
+        function initBackTop() {
+            const btn = document.getElementById('backTop');
+            window.addEventListener('scroll', () => {
+                btn.classList.toggle('visible', window.scrollY > 500);
+            }, { passive: true });
+            btn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        }
+
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function(e) {
+                    const id = this.getAttribute('href');
+                    if (id === '#' || id.length < 2) return;
+                    const target = document.querySelector(id);
+                    if (!target) return;
+                    e.preventDefault();
+                    window.scrollTo({ top: target.offsetTop - 100, behavior: 'smooth' });
+                });
+            });
+        }
+
+        function initLangButtons() {
+            document.getElementById('langBtn').addEventListener('click', toggleLanguage);
+            document.getElementById('langFloatBtn').addEventListener('click', toggleLanguage);
+        }
+
+        function initHeroVideo() {
+            const video = document.querySelector('.hero-video');
+            if (!video) return;
+            video.muted = true;
+            video.playsInline = true;
+            const playPromise = video.play();
+            if (playPromise !== undefined) {
+                playPromise.catch(() => {
+                    const playOnce = () => { video.play(); document.removeEventListener('touchstart', playOnce); document.removeEventListener('click', playOnce); };
+                    document.addEventListener('touchstart', playOnce, { once: true });
+                    document.addEventListener('click', playOnce, { once: true });
+                });
+            }
+        }
+
+        function init() {
+            setLanguage(currentLang);
+            initHeader();
+            initActiveNav();
+            initGallery();
+            initLightbox();
+            initReveal();
+            initCounters();
+            initBackTop();
+            initSmoothNavigation();
+            initLangButtons();
+            initHeroVideo();
+        }
+        
+        function initSmoothNavigation() {
+            // نفس وظيفة initSmoothScroll لكن باسم مختلف لتفادي أي تعارض
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function(e) {
+                    const id = this.getAttribute('href');
+                    if (id === '#' || id.length < 2) return;
+                    const target = document.querySelector(id);
+                    if (!target) return;
+                    e.preventDefault();
+                    window.scrollTo({ top: target.offsetTop - 100, behavior: 'smooth' });
+                });
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    </script>
+</body>
+</html>
